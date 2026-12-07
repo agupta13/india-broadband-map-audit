@@ -1,0 +1,31 @@
+## myspeed_hex_data_-2-download: top cells by test count (all resolutions)
+  {'h3': '833da1fffffffff', 'c': 1925783, 'district_id': '0098_DL', 'lsa_code': 'DL', 'dl_ALL': 4.03, 'dl_ALL_p50': 42.94, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '843da11ffffffff', 'c': 1859125, 'district_id': '0098_DL', 'lsa_code': 'DL', 'dl_ALL': 3.99, 'dl_ALL_p50': 42.63, 'minzoom': 4, 'maxzoom': 5}
+  {'h3': '853da117fffffff', 'c': 1788709, 'district_id': '0094_DL', 'lsa_code': 'DL', 'dl_ALL': 3.9, 'dl_ALL_p50': 42, 'minzoom': 6, 'maxzoom': 7}
+  {'h3': '863da1157ffffff', 'c': 1766200, 'district_id': '0094_DL', 'lsa_code': 'DL', 'dl_ALL': 3.86, 'dl_ALL_p50': 41.68, 'minzoom': 8, 'maxzoom': 9}
+  {'h3': '873da1150ffffff', 'c': 1763205, 'district_id': '0094_DL', 'lsa_code': 'DL', 'dl_ALL': 3.86, 'dl_ALL_p50': 41.61, 'minzoom': 10, 'maxzoom': 11}
+  {'h3': '883da11507fffff', 'c': 1762506, 'district_id': '0094_DL', 'lsa_code': 'DL', 'dl_ALL': 3.85, 'dl_ALL_p50': 41.6, 'minzoom': 12, 'maxzoom': 13}
+  {'h3': '83608bfffffffff', 'c': 82924, 'district_id': None, 'lsa_code': None, 'dl_ALL': 3.19, 'dl_ALL_p50': 44.98, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '833cf2fffffffff', 'c': 72116, 'district_id': '0343_WB', 'lsa_code': 'WB', 'dl_ALL': 2.86, 'dl_ALL_p50': 32.14, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '836189fffffffff', 'c': 55968, 'district_id': '0581_KT', 'lsa_code': 'KT', 'dl_ALL': 3.55, 'dl_ALL_p50': 50.61, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '8461893ffffffff', 'c': 51403, 'district_id': '0583_KT', 'lsa_code': 'KT', 'dl_ALL': 3.68, 'dl_ALL_p50': 52.61, 'minzoom': 4, 'maxzoom': 5}
+  {'h3': '83618cfffffffff', 'c': 49745, 'district_id': '633N001_TN', 'lsa_code': 'TN', 'dl_ALL': 3.606, 'dl_ALL_p50': 43.63, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '836088fffffffff', 'c': 49737, 'district_id': '0521_MH', 'lsa_code': 'MH', 'dl_ALL': 1.87, 'dl_ALL_p50': 40.97, 'minzoom': 3, 'maxzoom': 3}
+  national tests (LSA layer) 3499340; top res-8 cell holds 1762506 = 50.4%
+## myspeed_hex_data_-1-download: top cells by test count (all resolutions)
+  {'h3': '833da1fffffffff', 'c': 14080, 'district_id': '0098_DL', 'lsa_code': 'DL', 'dl_ALL': 10.901, 'dl_ALL_p50': 91.294, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '843da11ffffffff', 'c': 8567, 'district_id': '0098_DL', 'lsa_code': 'DL', 'dl_ALL': 12.709, 'dl_ALL_p50': 103.772, 'minzoom': 4, 'maxzoom': 5}
+  {'h3': '833cf2fffffffff', 'c': 7848, 'district_id': '0343_WB', 'lsa_code': 'WB', 'dl_ALL': 14.299, 'dl_ALL_p50': 104.972, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '83608bfffffffff', 'c': 6712, 'district_id': None, 'lsa_code': None, 'dl_ALL': 12.288, 'dl_ALL_p50': 95.251, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '83618cfffffffff', 'c': 4826, 'district_id': '633N001_TN', 'lsa_code': 'TN', 'dl_ALL': 9.9, 'dl_ALL_p50': 90.185, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '84608b5ffffffff', 'c': 4407, 'district_id': '0517_MH', 'lsa_code': 'MH', 'dl_ALL': 15.843, 'dl_ALL_p50': 105.451, 'minzoom': 4, 'maxzoom': 5}
+  {'h3': '8360a2fffffffff', 'c': 4375, 'district_id': '0538_AP', 'lsa_code': 'AP', 'dl_ALL': 15.554, 'dl_ALL_p50': 110.77, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '836088fffffffff', 'c': 4192, 'district_id': '0521_MH', 'lsa_code': 'MH', 'dl_ALL': 9.007, 'dl_ALL_p50': 75.462, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '843cf2dffffffff', 'c': 4155, 'district_id': '0343_WB', 'lsa_code': 'WB', 'dl_ALL': 19.479, 'dl_ALL_p50': 122.122, 'minzoom': 4, 'maxzoom': 5}
+  {'h3': '836189fffffffff', 'c': 4149, 'district_id': '0581_KT', 'lsa_code': 'KT', 'dl_ALL': 16.77, 'dl_ALL_p50': 104.266, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '836031fffffffff', 'c': 3867, 'district_id': '0593_KR', 'lsa_code': 'KR', 'dl_ALL': 9.139, 'dl_ALL_p50': 97.308, 'minzoom': 3, 'maxzoom': 3}
+  {'h3': '833d8dfffffffff', 'c': 3774, 'district_id': '0176_UPE', 'lsa_code': 'UPE', 'dl_ALL': 10.877, 'dl_ALL_p50': 90.901, 'minzoom': 3, 'maxzoom': 3}
+  national tests (LSA layer) 326906; top res-8 cell holds 428 = 0.1%
+## IDT 5G coverage samples: 2719; earliest 2025-04-02; latest 2026-07-24; by month: [('2025-04', 115), ('2025-05', 143), ('2025-06', 183), ('2025-07', 344), ('2025-08', 179), ('2025-09', 210), ('2025-10', 74), ('2025-11', 201), ('2025-12', 177), ('2026-01', 119), ('2026-02', 141), ('2026-03', 81), ('2026-04', 184), ('2026-05', 189), ('2026-06', 220), ('2026-07', 159)]
+  keys: ['\ufeffDate', 'device_type', 'manufacturer', 'model', 'operating_system', 'Technology', 'LSA', 'City', 'rsrp', 'rsrq', 'sinr', 'ssRsrp', 'ssRsrq', 'ssSinr']
+## Cellular (-1) district layer: c_WIFI 50377 of c_ALL 326541 = 15.4%

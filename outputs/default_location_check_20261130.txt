@@ -1,0 +1,27 @@
+## myspeed_hex_data_-2-download
+  res 3: cell 833da1fffffffff area 12833.418 km2  tests c=1925783  headline=4.03 median=42.94
+  res 4: cell 843da11ffffffff area 1833.441 km2  tests c=1859125  headline=3.99 median=42.63
+  res 5: cell 853da117fffffff area 262.567 km2  tests c=1788709  headline=3.9 median=42
+  res 6: cell 863da1157ffffff area 37.481 km2  tests c=1766200  headline=3.86 median=41.68
+  res 7: cell 873da1150ffffff area 5.354 km2  tests c=1763205  headline=3.86 median=41.61
+  res 8: cell 883da11507fffff area 0.765 km2  tests c=1762506  headline=3.85 median=41.6
+  res 9: cell 893da115063ffff area 0.109 km2  tests c=None  headline=None median=None
+  res 10: cell 8a3da115062ffff area 0.016 km2  tests c=None  headline=None median=None
+## myspeed_hex_data_-1-download
+  res 3: cell 833da1fffffffff area 12833.418 km2  tests c=14080  headline=10.901 median=91.294
+  res 4: cell 843da11ffffffff area 1833.441 km2  tests c=8567  headline=12.709 median=103.772
+  res 5: cell 853da117fffffff area 262.567 km2  tests c=2999  headline=29.22 median=158.78
+  res 6: cell 863da1157ffffff area 37.481 km2  tests c=988  headline=66.972 median=242.779
+  res 7: cell 873da1150ffffff area 5.354 km2  tests c=608  headline=121.867 median=296.39
+  res 8: cell 883da11507fffff area 0.765 km2  tests c=428  headline=166.287 median=328.159
+  res 9: cell 893da115063ffff area 0.109 km2  tests c=None  headline=None median=None
+  res 10: cell 8a3da115062ffff area 0.016 km2  tests c=None  headline=None median=None
+## myspeed_hex_data_-1-coverage
+  res 3: cell 833da1fffffffff area 12833.418 km2  tests c=7998  headline=-99 median=-93
+  res 4: cell 843da11ffffffff area 1833.441 km2  tests c=4684  headline=-100 median=-93
+  res 5: cell 853da117fffffff area 262.567 km2  tests c=1854  headline=-97 median=-89
+  res 6: cell 863da1157ffffff area 37.481 km2  tests c=662  headline=-97 median=-88
+  res 7: cell 873da1150ffffff area 5.354 km2  tests c=404  headline=-93 median=-85
+  res 8: cell 883da11507fffff area 0.765 km2  tests c=261  headline=-94 median=-84
+  res 9: cell 893da115063ffff area 0.109 km2  tests c=None  headline=None median=None
+  res 10: cell 8a3da115062ffff area 0.016 km2  tests c=None  headline=None median=None

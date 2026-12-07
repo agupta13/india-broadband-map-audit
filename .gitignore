@@ -1,0 +1,4 @@
+tiles/
+__pycache__/
+*.pbf
+.DS_Store

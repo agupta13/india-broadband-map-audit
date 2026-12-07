@@ -1,0 +1,11 @@
+console.log(pwd);
+const pa = await openTab('https://anubhav.trai.gov.in');
+await pa.getByRole('button',{name:'Access SDK'}).click();
+await sleep(800);
+console.log(await pa.locator('[role="dialog"]').innerText());
+await pa.screenshot({path:'./artifacts/anubhav_sdk_dialog.png'});
+const pd = await openTab('https://anubhav.trai.gov.in/citizen/my-speed/dashboard');
+await sleep(6000);
+await pd.screenshot({path:'./artifacts/anubhav_dashboard_default.png'});
+const sd = await snapshot(pd);
+console.log(sd.tree);
